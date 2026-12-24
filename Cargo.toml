@@ -716,17 +716,17 @@ walkdir = "2.3.3"
 vergen-git2 = "1.0.5"
 
 [patch.crates-io]
-revm = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7" }
-revm-bytecode = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-bytecode" }
-revm-database = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-database" }
-revm-state = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-state" }
-revm-primitives = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-primitives" }
-revm-interpreter = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-interpreter" }
-revm-inspector = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-inspector" }
-revm-context = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-context" }
-revm-context-interface = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-context-interface" }
-revm-database-interface = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "revm-database-interface" }
-op-revm = { git = "https://github.com/0gfoundation/revm", rev = "6ba11f7052fa3de8aec344fd5acd952bb23b0ed7", package = "op-revm" }
+revm = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285" }
+revm-bytecode = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-bytecode" }
+revm-database = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-database" }
+revm-state = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-state" }
+revm-primitives = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-primitives" }
+revm-interpreter = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-interpreter" }
+revm-inspector = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-inspector" }
+revm-context = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-context" }
+revm-context-interface = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-context-interface" }
+revm-database-interface = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "revm-database-interface" }
+op-revm = { git = "https://github.com/0gfoundation/revm", rev = "a90a71cc75a4a377a8893da5064ba50d8c4c3285", package = "op-revm" }
 
 # 0G bridge: alloy-evm fork carrying the bridge system-call hook (feat/cross-chain-bridge).
 # For local development, replace both lines with path pins:
